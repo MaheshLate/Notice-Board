@@ -24,7 +24,7 @@ export default function NoticeCard({ notice, onDelete }: Props) {
   };
 
   return (
-    <div className="border rounded-lg shadow p-5 mb-4 bg-white">
+    <div className="border border-gray-200 rounded-xl shadow-md p-6 mb-8 bg-white hover:shadow-lg transition-shadow duration-300">
       <div className="flex justify-between items-start">
         <div>
           <h2 className="text-xl font-bold">{notice.title}</h2>
@@ -59,7 +59,9 @@ export default function NoticeCard({ notice, onDelete }: Props) {
         </div>
       </div>
 
-      <p className="mt-4">{notice.body}</p>
+      <p className="mt-6 text-gray-700 leading-7">
+  {notice.body}
+</p>
 
       <div className="mt-4 flex justify-between text-sm text-gray-500">
         <span>{notice.priority}</span>
